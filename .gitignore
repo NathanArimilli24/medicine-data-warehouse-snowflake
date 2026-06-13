@@ -1,0 +1,26 @@
+# Claude Code local settings — never commit
+.claude/
+
+# Local-only portfolio website build
+website/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large raw data (download from Kaggle — see data/README.md)
+data/Medicine_Details.csv
+*.csv.gz
+
+# SQL / editor temp files
+*.tmp
